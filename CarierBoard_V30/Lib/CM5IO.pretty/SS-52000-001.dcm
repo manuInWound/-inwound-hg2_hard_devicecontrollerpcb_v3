@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP SS-52000-001
+D USB 3.0 - A Connector | 1 Port | Right Angle Receptacle | Shielded
+K
+F https://www.belfuse.com/resources/drawings/stewartconnector/dr-stw-ss-52000-001.pdf
+$ENDCMP
+#
+#End Doc Library

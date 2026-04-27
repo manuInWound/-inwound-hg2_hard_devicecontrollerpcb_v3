@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 63849-1
+D Contact Features: Mating Tab Width .25 INCH | PCB Terminal Type Tab | Contact Underplating Material Thickness 2.54 MICM | PCB Contact Termination Area Plating Material Thickness 150 MICIN | Terminal Plating Material Tin | PCB Contact Termination Area Plating Material Thickness 3.81 MICM | Mating Tab Thickness .032 INCH | Terminal Size 6.35 | Terminal Orientation Straight | Mating Tab Width 6.35 MM | Mating Tab Thickness .81 MM | Contact Underplating Material Copper or Nickel | Contact Underplating Material 
+K
+F https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=82159_PCB_TERMINALS_AND_DISCONNECTS&DocType=Catalog%20Section&DocLang=English&PartCntxt=63849-1&DocFormat=pdf
+$ENDCMP
+#
+#End Doc Library

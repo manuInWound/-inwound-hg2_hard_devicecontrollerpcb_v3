@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ASPI-7318-4R7M-T
+D Inductor Power Shielded Wirewound 4.7uH 20% 200KHz 5A 40mOhm DCR T/R
+K
+F https://abracon.com/Magnetics/power/ASPI7318.pdf
+$ENDCMP
+#
+#End Doc Library

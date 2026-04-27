@@ -1,0 +1,160 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "DTC143EET1G" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "Q" (id 0) (at -5.08 7.62 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "DTC143EET1G" (id 1) (at -5.08 -10.16 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "DTC143EET1G:SOT50P160X90-3N" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MF" "ON Semiconductor" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MAXIMUM_PACKAGE_HEIGHT" "0.9mm" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Package" "SC-70-3 ON Semiconductor" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Price" "None" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Check_prices" "https://www.snapeda.com/parts/DTC143EET1G/Onsemi/view-part/?ref=eda" (id 8) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "STANDARD" "IPC 7351B" (id 9) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "PARTREV" "3" (id 10) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "SnapEDA_Link" "https://www.snapeda.com/parts/DTC143EET1G/Onsemi/view-part/?ref=snap" (id 11) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MP" "DTC143EET1G" (id 12) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Description" "\n                        \n                            Pre-Biased Bipolar Transistor (BJT) NPN - Pre-Biased 50 V 100 mA 200 mW Surface Mount SC-75, SOT-416\n                        \n" (id 13) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Availability" "In Stock" (id 14) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MANUFACTURER" "ON Semiconductor" (id 15) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "DTC143EET1G_0_0"
+      (polyline
+        (pts (xy -2.54 0.0) (xy -2.286 0.762)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -2.286 0.762) (xy -2.032 -0.508)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -2.032 -0.508) (xy -1.778 0.762)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -1.778 0.762) (xy -1.524 -0.508)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -1.524 -0.508) (xy -1.27 0.762)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -1.27 0.762) (xy -1.016 -0.508)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -1.016 -0.508) (xy -0.762 0.0)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -0.762 0.0) (xy 0.0 0.0)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.0 0.0) (xy 2.286 0.0)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.0 0.0) (xy 0.0 -0.762)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.0 -0.762) (xy 0.508 -1.016)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.508 -1.016) (xy -0.254 -1.27)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -0.254 -1.27) (xy 0.508 -1.524)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.508 -1.524) (xy -0.254 -1.778)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -0.254 -1.778) (xy 0.508 -2.032)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.508 -2.032) (xy -0.254 -2.286)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy -0.254 -2.286) (xy 0.0 -2.54)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.0 -2.54) (xy 0.0 -3.556)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 0.0 -3.556) (xy 5.08 -3.556)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 5.08 -2.54) (xy 5.08 -5.08)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 5.08 2.54) (xy 3.048 1.524)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 4.08 -2.04) (xy 2.848 -1.424)) (stroke (width 0.1524))
+      )
+      (rectangle (start 2.286 -2.54) (end 3.048 2.54)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (polyline
+        (pts
+          (xy 3.81 -2.54)
+          (xy 4.318 -1.524)
+          (xy 5.08 -2.54)
+          (xy 3.81 -2.54)
+        )
+        (stroke (width 0.1524)) (fill (type outline))
+      )
+      (circle (center 0.0 0.0) (radius 0.15)
+        (stroke (width 0.3)) (fill (type none))
+      )
+      (circle (center 5.08 -3.556) (radius 0.15)
+        (stroke (width 0.3)) (fill (type none))
+      )
+      (pin passive line (at -5.08 0.0 0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 5.08 -7.62 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 5.08 5.08 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)

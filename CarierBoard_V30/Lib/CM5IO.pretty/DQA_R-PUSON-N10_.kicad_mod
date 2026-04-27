@@ -1,0 +1,190 @@
+(footprint "DQA_R-PUSON-N10_"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "DQA (R-PUSON-N10)")
+	(tags "Diode")
+	(property "Reference" "D**"
+		(at -0.34483 -1.37981 0)
+		(layer "F.SilkS")
+		(uuid "9e415d2b-c9d0-4995-adf8-3cddfabe1c7d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "DQA(R-PUSON-N10)"
+		(at -0.34483 -1.37981 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2a864a81-8b2d-4a68-a92d-ada2d8642bb7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e4fd8a9d-687b-4c75-a78d-4376ca667b2c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f1273e32-48c8-4d10-bf41-615084e90bac")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center -1.013 0.842)
+		(end -1.013 0.8606)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "10080ab1-621e-4a1a-8fb9-9cdf9627d710")
+	)
+	(fp_line
+		(start -1.25 -0.5)
+		(end 1.25 -0.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "da03181e-a716-4f31-9794-d91cb9fc326c")
+	)
+	(fp_line
+		(start -1.25 0.5)
+		(end -1.25 -0.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "45b50e7a-3e25-46c1-902d-4899e741215d")
+	)
+	(fp_line
+		(start 1.25 -0.5)
+		(end 1.25 0.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "665d4b94-2344-41d3-987d-78e3914bd920")
+	)
+	(fp_line
+		(start 1.25 0.5)
+		(end -1.25 0.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "80a8869b-b059-4e61-a19d-d8535f59583c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.34483 -1.37981 0)
+		(layer "F.Fab")
+		(uuid "bd809a6f-e5f4-4c6f-b7e4-271e7ad49ead")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1 0.385)
+		(size 0.3 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e7003d72-cb28-4b72-b681-3c382ee189ed")
+	)
+	(pad "2" smd rect
+		(at -0.5 0.385)
+		(size 0.3 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bbf9b9f5-7f5d-40bc-8c6c-9db8c51d16b7")
+	)
+	(pad "3" smd rect
+		(at 0 0.385)
+		(size 0.4 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "49330dbb-b850-4f46-b995-f88da5ae6839")
+	)
+	(pad "4" smd rect
+		(at 0.5 0.385)
+		(size 0.3 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bc504bc1-f1d8-44e8-9918-e70fb7fdabbe")
+	)
+	(pad "5" smd rect
+		(at 1 0.385)
+		(size 0.3 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "62401575-712c-42b2-9463-a13599a67346")
+	)
+	(pad "6" smd rect
+		(at 1 -0.385)
+		(size 0.3 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "aaba1c16-52de-47e6-b649-9d3cb048134f")
+	)
+	(pad "7" smd rect
+		(at 0.5 -0.385)
+		(size 0.3 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "09d9695d-8e35-4253-8eb7-07f5c44b700a")
+	)
+	(pad "8" smd rect
+		(at 0 -0.385)
+		(size 0.4 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ccac66b3-2a9b-43d8-bcbb-afb9f8030054")
+	)
+	(pad "9" smd rect
+		(at -0.5 -0.385)
+		(size 0.3 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f87018c7-b2ef-4556-b19d-13eae3b078c2")
+	)
+	(pad "10" smd rect
+		(at -1 -0.385)
+		(size 0.3 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c3791886-d715-45a2-9352-2f9f45745b3b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Lib/CM5IO.3dshapes/TPD4E05U06DQAR.stp"
+		(offset
+			(xyz 0 0 0.5299999634)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -90)
+		)
+	)
+)

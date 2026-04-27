@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MPLC0730L4R7
+D 4.7 H Shielded Wirewound Inductor 5 A 41mOhm Max 2-SMD, J-Lead
+K
+F https://www.kemet.com/en/us/search.html?q=MPLC0730L4R7
+$ENDCMP
+#
+#End Doc Library

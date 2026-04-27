@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TLRP3A20WR010FTE
+D Configuration Features: Number of Resistors 1 | Dimensions: Product Length 6.4 MM | Product Height .7 MM | Product Width 3.2 MM | Product Height .028 INCH | Product Length .252 INCH | Product Width .126 INCH | Electrical Characteristics: Passive Component Tolerance 1 PCT | Power Rating 2 WATT | Resistance Value .01 OHM | Resistance Class Up to 1k | Packaging Features: Packaging Method Taped & Reeled | Product Type Features: Resistor Type Current Sensing Resistor | Package Size Code 2512 | Element Type Met
+K
+F https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773449-4&DocType=Data%20Sheet&DocLang=English&PartCntxt=2176421-1&DocFormat=pdf
+$ENDCMP
+#
+#End Doc Library

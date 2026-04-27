@@ -1,0 +1,503 @@
+PCBNEW-LibModule-V1  2025-04-21 17:17:44
+# encoding utf-8
+Units mm
+$INDEX
+2199119-8
+$EndINDEX
+$MODULE 2199119-8
+Po 0 0 0 15 68066fa8 00000000 ~~
+Li 2199119-8
+Cd 2199119-8
+Kw Connector
+Sc 0
+At STD
+AR 
+Op 0 0 0
+T0 0 0 1.27 1.27 0 0.254 N V 21 N "J**"
+T1 0 0 1.27 1.27 0 0.254 N I 21 N "2199119-8"
+DS -10.95 4.35 10.95 4.35 0.2 24
+DS 10.95 4.35 10.95 -4.35 0.2 24
+DS 10.95 -4.35 -10.95 -4.35 0.2 24
+DS -10.95 -4.35 -10.95 4.35 0.2 24
+DS 10.95 4.35 10.95 -1.2 0.1 21
+DS -10.95 4.35 -9.6 4.35 0.1 21
+DS 10.95 4.35 9.6 4.35 0.1 21
+DS -10.95 4.35 -10.95 -1.2 0.1 21
+$PAD
+Po -9.25 -3.775
+Sh "1" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -9 3.775
+Sh "2" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -8.75 -3.775
+Sh "3" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -8.5 3.775
+Sh "4" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -8.25 -3.775
+Sh "5" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -8 3.775
+Sh "6" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -7.75 -3.775
+Sh "7" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -7.5 3.775
+Sh "8" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -7.25 -3.775
+Sh "9" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -7 3.775
+Sh "10" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -6.75 -3.775
+Sh "11" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -6.5 3.775
+Sh "12" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -6.25 -3.775
+Sh "13" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -6 3.775
+Sh "14" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -5.75 -3.775
+Sh "15" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -5.5 3.775
+Sh "16" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -5.25 -3.775
+Sh "17" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -5 3.775
+Sh "18" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -4.75 -3.775
+Sh "19" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -4.5 3.775
+Sh "20" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -4.25 -3.775
+Sh "21" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -4 3.775
+Sh "22" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -3.75 -3.775
+Sh "23" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -3.5 3.775
+Sh "24" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -3.25 -3.775
+Sh "25" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -3 3.775
+Sh "26" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -2.75 -3.775
+Sh "27" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -2.5 3.775
+Sh "28" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -2.25 -3.775
+Sh "29" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -2 3.775
+Sh "30" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -1.75 -3.775
+Sh "31" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -1.5 3.775
+Sh "32" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -1.25 -3.775
+Sh "33" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -1 3.775
+Sh "34" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -0.75 -3.775
+Sh "35" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -0.5 3.775
+Sh "36" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -0.25 -3.775
+Sh "37" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 0 3.775
+Sh "38" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 0.25 -3.775
+Sh "39" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 0.5 3.775
+Sh "40" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 0.75 -3.775
+Sh "41" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 1 3.775
+Sh "42" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 1.25 -3.775
+Sh "43" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 1.5 3.775
+Sh "44" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 1.75 -3.775
+Sh "45" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 2 3.775
+Sh "46" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 2.25 -3.775
+Sh "47" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 2.5 3.775
+Sh "48" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 2.75 -3.775
+Sh "49" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 3 3.775
+Sh "50" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 3.25 -3.775
+Sh "51" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 3.5 3.775
+Sh "52" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 3.75 -3.775
+Sh "53" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 4 3.775
+Sh "54" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 4.25 -3.775
+Sh "55" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 4.5 3.775
+Sh "56" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 4.75 -3.775
+Sh "57" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 5 3.775
+Sh "58" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 5.25 -3.775
+Sh "59" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 5.5 3.775
+Sh "60" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 5.75 -3.775
+Sh "61" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 6 3.775
+Sh "62" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 6.25 -3.775
+Sh "63" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 6.5 3.775
+Sh "64" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 6.75 -3.775
+Sh "65" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 7 3.775
+Sh "66" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 7.25 -3.775
+Sh "67" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 7.5 3.775
+Sh "68" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 7.75 -3.775
+Sh "69" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 8 3.775
+Sh "70" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 8.25 -3.775
+Sh "71" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 8.5 3.775
+Sh "72" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 8.75 -3.775
+Sh "73" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 9 3.775
+Sh "74" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 9.25 -3.775
+Sh "75" R 0.3 1.55 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -10.35 -3
+Sh "76" R 1.2 2.75 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po 10.35 -3
+Sh "77" R 1.2 2.75 0 0 0
+At SMD N 00888000
+Ne 0 ""
+$EndPAD
+$PAD
+Po -10 1.5
+Sh "78" C 1.1 1.1 0 0 900
+Dr 1.1 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$PAD
+Po 10 1.5
+Sh "79" C 1.6 1.6 0 0 900
+Dr 1.6 0 0
+At STD N 00E0FFFF
+Ne 0 ""
+$EndPAD
+$EndMODULE 2199119-8
+$EndLIBRARY

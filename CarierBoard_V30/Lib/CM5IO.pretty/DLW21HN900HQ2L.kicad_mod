@@ -1,0 +1,247 @@
+(footprint "DLW21HN900HQ2L"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "L11"
+		(at 0.0165 -1.7018 0)
+		(layer "F.SilkS")
+		(uuid "7b0e87c0-7ecd-4c76-b6d0-2587d675f806")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "DLW21H"
+		(at 5.5152 1.6064 0)
+		(layer "F.Fab")
+		(uuid "23336252-55f0-4d1f-b8cb-721a83e10695")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b08ee42-0524-4d44-a0ed-e0f7810a6132")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa270ea8-39f0-44c0-97c0-032be376e4cf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "EC" "301"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44bcc118-9601-4517-b4d8-2e0d0544dca3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Murata"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cddd9353-9e89-4cb0-94a1-e54b880560e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Part-Number" "DLW21HN900SQ2L"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "989c1879-755a-4fa4-83c9-03a1e06855a3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1 -0.92)
+		(end 1 -0.92)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70021831-5243-46e2-959a-fc73a8e57b08")
+	)
+	(fp_line
+		(start 1 0.92)
+		(end -1 0.92)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "067343c2-6629-4fe4-ab19-f299ebd5ef0e")
+	)
+	(fp_circle
+		(center -1.85 0.42)
+		(end -1.75 0.42)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "3df2cb8b-a3ae-4466-a601-0470b2f5ace7")
+	)
+	(fp_line
+		(start -1.55 -0.85)
+		(end 1.55 -0.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b5b5e95b-da97-497f-b1f3-00e26f95299f")
+	)
+	(fp_line
+		(start -1.55 0.85)
+		(end -1.55 -0.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "846f11c3-7857-461a-93d0-5a3c3bdf3927")
+	)
+	(fp_line
+		(start 1.55 -0.85)
+		(end 1.55 0.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "24b7ab3e-97b1-4179-9ead-6f110754a32d")
+	)
+	(fp_line
+		(start 1.55 0.85)
+		(end -1.55 0.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ed1cdb97-ba71-44c9-af0d-6b28c1343aa1")
+	)
+	(fp_line
+		(start -1 -0.6)
+		(end 1 -0.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ffdd7912-7770-4ea3-aef7-a97e8c6f9d7a")
+	)
+	(fp_line
+		(start -1 0.6)
+		(end -1 -0.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fd060018-e0a1-4453-b3c3-a09f8614da06")
+	)
+	(fp_line
+		(start 1 -0.6)
+		(end 1 0.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0970beb7-53a4-4d1a-9be5-dd2eff574bf9")
+	)
+	(fp_line
+		(start 1 0.6)
+		(end -1 0.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "38f33f50-fd76-4c27-993c-acedc7a75576")
+	)
+	(fp_circle
+		(center -1.85 0.42)
+		(end -1.75 0.42)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ddce3925-8a51-48d9-a789-a58df9499efe")
+	)
+	(pad "1" smd rect
+		(at -0.85 0.4)
+		(size 0.9 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8042b1ac-b550-400f-b681-42ec41f66cac")
+	)
+	(pad "2" smd rect
+		(at 0.85 0.4)
+		(size 0.9 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a07d1d81-419d-4ca4-88bb-db085fd3bfba")
+	)
+	(pad "3" smd rect
+		(at 0.85 -0.4)
+		(size 0.9 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d44da8d2-2d5a-47a9-834f-0f83642358be")
+	)
+	(pad "4" smd rect
+		(at -0.85 -0.4)
+		(size 0.9 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1ce5fa02-fcc7-459b-acd1-dd196fd0fdba")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Lib/CM5IO.3dshapes/DLW21HN900SQ2B.stp"
+		(offset
+			(xyz 0 0 0.9)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

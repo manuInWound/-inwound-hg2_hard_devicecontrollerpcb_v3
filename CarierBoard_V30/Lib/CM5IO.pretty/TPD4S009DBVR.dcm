@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPD4S009DBVR
+D 4-Channel ESD Solution for High-Speed Differential Interface
+K
+F http://www.ti.com/lit/ds/symlink/tpd4s009.pdf
+$ENDCMP
+#
+#End Doc Library
